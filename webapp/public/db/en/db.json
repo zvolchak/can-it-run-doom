@@ -2110,6 +2110,37 @@
             ],
             "previewImg": "https://raw.githubusercontent.com/zvolchak/can-it-run-doom/main/storage/images/robot-operating-system.png",
             "isPublished": true
+        },
+        {
+            "id": "1070",
+            "title": "Doom in Bruno",
+            "description": "Playing Doom E1M1 in the Bruno API Client app",
+            "authors": [
+                {
+                    "name": "Zolt\u00e1n Bugir",
+                    "url": "https://github.com/zoli90/"
+                }
+            ],
+            "sourcesUrl": [
+                {
+                    "name": "Github",
+                    "url": "https://github.com/zoli90/bruno-doom/blob/main/README.md#demo"
+                }
+            ],
+            "sourceCodeUrl": [
+                {
+                    "name": "Github Repo",
+                    "url": "https://github.com/zoli90/bruno-doom"
+                }
+            ],
+            "isFirstLevelComplete": true,
+            "publishDate": "Dec 23, 2026",
+            "tags": [
+                "developer-tool",
+                "chocolate-doom"
+            ],
+            "previewImg": "https://raw.githubusercontent.com/zvolchak/can-it-run-doom/main/storage/images/bruno-santa.png",
+            "isPublished": true
         }
     ]
 }
